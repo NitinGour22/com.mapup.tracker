@@ -1,0 +1,83 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/background"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- TITLE -->
+    <TextView
+        android:text="GPS Tracker"
+        android:textColor="@color/text_primary"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:text="Track your trips and view toll insights"
+        android:textColor="@color/text_secondary"
+        android:layout_marginBottom="24dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- STATUS CARD -->
+    <androidx.cardview.widget.CardView
+        android:layout_marginBottom="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:padding="20dp"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tracking Status"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/txtTrackingStatus"
+                android:text="Not Tracking"
+                android:textColor="@color/text_secondary"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- BUTTONS -->
+
+    <Button
+        android:id="@+id/btnStart"
+        android:text="Start Tracking"
+        android:backgroundTint="@color/primary"
+        android:textColor="@android:color/white"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"/>
+
+    <Button
+        android:id="@+id/btnStop"
+        android:text="Stop Tracking"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/accent"
+        android:textColor="@android:color/white"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"/>
+
+    <Button
+        android:id="@+id/btnHistory"
+        android:text="View Session History"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"/>
+
+</LinearLayout>
